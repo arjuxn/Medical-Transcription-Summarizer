@@ -1,0 +1,3 @@
+MEDICAL TRANSCRIPTION SUMMARIZER - METHODOLOGY SUMMARY
+
+This project implements an automated NLP system for medical transcription summarization. The architecture comprises three modules: preprocessing (text normalization, stopword removal), summarization (TextRank algorithm), and a Streamlit web interface. The system processes raw medical text through cleaning and tokenization phases, then applies graph-based ranking to extract key sentences. The web UI offers three operational modes: single text input, CSV batch processing, and dataset sampling. Users can adjust summary length (1-10 sentences) and export results in multiple formats. The modular design ensures scalability and enables future enhancements while maintaining robust error handling for production use.
